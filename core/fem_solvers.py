@@ -87,7 +87,7 @@ def solve_prob_21(params: Dict[str, Any]) -> Dict[str, Any]:
             "latex": (
                 rf"E = {E_GPa:g}\times 10^9\text{{ Pa}},\quad A = {A_mm2:g}\times 10^{{-6}}\text{{ m}}^2,\quad L = {L_val:g}\text{{ m}}"
                 r"\\"
-                rf"K_e = {k_MN:.4g}\times 10^6 \begin{bmatrix} 1 & -1 \\ -1 & 1 \end{bmatrix}\text{{ N/m}}"
+       rf"K_e = {k_MN:.4g}\times 10^6 \begin{{bmatrix}} 1 & -1 \\ -1 & 1 \end{{bmatrix}}\text{{ N/m}}"
             ),
         },
     ]
