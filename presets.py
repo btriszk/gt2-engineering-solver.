@@ -721,3 +721,67 @@ def get_default_params(problem_id: int) -> Dict[str, Any]:
 def get_group_problems(group_key: str) -> List[Dict[str, Any]]:
     """Trả về danh sách cấu hình bài toán thuộc nhóm `group_key` (A–E)."""
     return [PROBLEMS[pid] for pid in GROUPS[group_key]["problems"]]
+    # ==============================================================================
+# CẬP NHẬT LẠI NHÓM VÀ THỨ TỰ BÀI TOÁN 1-25 THEO MỤC LỤC TIỂU LUẬN
+# ==============================================================================
+GROUPS = {
+    "A": {
+        "name": "1. Ứng dụng tiêu biểu",
+        "problems": [16, 18, 11, 21],
+    },
+    "B": {
+        "name": "2. Ứng dụng trong thiết kế cơ khí và cơ học kết cấu",
+        "problems": [1, 20, 22],
+    },
+    "C": {
+        "name": "3. Ứng dụng trong truyền nhiệt và năng lượng",
+        "problems": [12, 5, 15],
+    },
+    "D": {
+        "name": "4. Ứng dụng trong hình học kỹ thuật, cơ học chất lưu và trường vật lý",
+        "problems": [2, 13, 14, 17, 19],
+    },
+    "E": {
+        "name": "5. Ứng dụng trong robot, dao động và mô phỏng tính toán",
+        "problems": [3, 4, 23, 24, 25, 6, 7, 8, 9, 10],
+    },
+}
+
+_NEW_TITLES = {
+    # Nhóm 1: Ứng dụng tiêu biểu
+    16: ("A", "Bài toán 1: Tính trọng tâm bản mã có mật độ vật liệu không đồng đều"),
+    18: ("A", "Bài toán 2: Xác định mật độ dòng nhiệt trên tấm kim loại bằng Gradient"),
+    11: ("A", "Bài toán 3: Xác định nhiệt độ cực đại trên bề mặt chip điện tử"),
+    21: ("A", "Bài toán 4: Dùng tích phân để lập ma trận độ cứng phần tử thanh"),
+    # Nhóm 2: Thiết kế cơ khí và cơ học kết cấu
+    1:  ("B", "Bài toán 5: Tập trung ứng suất quanh lỗ chốt bản mã tay cần máy xúc"),
+    20: ("B", "Bài toán 6: Tối ưu hóa lượng thép chế tạo bể chứa thủy lực bằng nhân tử Lagrange"),
+    22: ("B", "Bài toán 7: Dùng tích phân Gauss để quy đổi tải phân bố thành tải nút"),
+    # Nhóm 3: Truyền nhiệt và năng lượng
+    12: ("C", "Bài toán 8: Tính tổng công suất nhiệt trên bề mặt tấm pin năng lượng"),
+    5:  ("C", "Bài toán 9: Cân bằng thoát nhiệt mô-đun pin xe điện (EV) hình hộp chữ nhật"),
+    15: ("C", "Bài toán 10: Ước lượng mức tiêu thụ năng lượng bằng khai triển Taylor"),
+    # Nhóm 4: Hình học kỹ thuật, cơ học chất lưu và trường vật lý
+    2:  ("D", "Bài toán 11: Tính diện tích tiết diện và lưu tải khí động biên dạng cánh NACA 0012"),
+    13: ("D", "Bài toán 12: Tính tổng điện tích trong vật thể hình trụ"),
+    14: ("D", "Bài toán 13: Tính chiều dài dây cáp có dạng parabol"),
+    17: ("D", "Bài toán 14: Kiểm tra tính nén được của dòng lưu chất bằng toán tử phân kỳ"),
+    19: ("D", "Bài toán 15: Tính lưu lượng khối lượng qua buồng phân phối khí"),
+    # Nhóm 5: Robot, dao động và mô phỏng tính toán
+    3:  ("E", "Bài toán 16: Kiểm soát vận tốc 3D và điểm kỳ dị của tay máy Robot hàn 3-DOF"),
+    4:  ("E", "Bài toán 17: Phân tích dao động và cộng hưởng khung nhà 3 tầng (Chuỗi Fourier)"),
+    23: ("E", "Bài toán 18: Dùng khử Gauss để tìm chuyển vị từ hệ phương trình FEM"),
+    24: ("E", "Bài toán 19: Dùng Newton–Raphson cho bài toán FEM phi tuyến"),
+    25: ("E", "Bài toán 20: Dùng phương pháp Newmark-beta để mô phỏng đáp ứng động theo thời gian"),
+    6:  ("E", "Bài toán 21: Thiết kế tiết diện dầm chữ nhật chịu uốn tối ưu từ phôi tròn"),
+    7:  ("E", "Bài toán 22: Tính hợp lực và tâm áp lực nền dưới bản móng tam giác"),
+    8:  ("E", "Bài toán 23: Xác định mô-men quán tính của tiết diện mặt cắt ngang khoét rỗng"),
+    9:  ("E", "Bài toán 24: Xác định trọng tâm của khối kết cấu không đồng chất (Tọa độ trụ)"),
+    10: ("E", "Bài toán 25: Tính công của trường lực tác dụng lên cơ cấu nâng chuyển"),
+}
+
+for _pid, (_grp, _new_title) in _NEW_TITLES.items():
+    if _pid in PROBLEMS:
+        PROBLEMS[_pid]["group"] = _grp
+        PROBLEMS[_pid]["title"] = _new_title
+        PROBLEMS[_pid]["short_title"] = _new_title
