@@ -747,37 +747,73 @@ GROUPS = {
     },
 }
 
+# ==============================================================================
+# CẬP NHẬT 6 NHÓM (3.1 - 3.6) VÀ THỨ TỰ 25 BÀI TOÁN THEO MỤC LỤC MỚI
+# ==============================================================================
+GROUPS = {
+    "3.1": {
+        "name": "3.1 Các ứng dụng tiêu biểu",
+        "problems": [20, 12, 5, 9],
+    },
+    "3.2": {
+        "name": "3.2 Các bài toán thiết kế cơ khí và cơ học kết cấu",
+        "problems": [16, 21, 1, 22],
+    },
+    "3.3": {
+        "name": "3.3 Các bài toán truyền nhiệt và năng lượng",
+        "problems": [18, 11, 15],
+    },
+    "3.4": {
+        "name": "3.4 Các bài toán hình học kỹ thuật, cơ học chất lưu và trường vật lý",
+        "problems": [2, 13, 14, 17, 19],
+    },
+    "3.5": {
+        "name": "3.5 Các bài toán phân tích Robot, dao động và mô phỏng tính toán",
+        "problems": [3, 4, 23, 24, 25],
+    },
+    "3.6": {
+        "name": "3.6 Các bài toán tối ưu hóa kết cấu, đặc trưng hình học và công của trường lực",
+        "problems": [6, 7, 8, 10],
+    },
+}
+
 _NEW_TITLES = {
-    # Nhóm 1: Ứng dụng tiêu biểu
-    16: ("A", "Bài toán 1: Tính trọng tâm bản mã có mật độ vật liệu không đồng đều"),
-    18: ("A", "Bài toán 2: Xác định mật độ dòng nhiệt trên tấm kim loại bằng Gradient"),
-    11: ("A", "Bài toán 3: Xác định nhiệt độ cực đại trên bề mặt chip điện tử"),
-    21: ("A", "Bài toán 4: Dùng tích phân để lập ma trận độ cứng phần tử thanh"),
-    # Nhóm 2: Thiết kế cơ khí và cơ học kết cấu
-    1:  ("B", "Bài toán 5: Tập trung ứng suất quanh lỗ chốt bản mã tay cần máy xúc"),
-    20: ("B", "Bài toán 6: Tối ưu hóa lượng thép chế tạo bể chứa thủy lực bằng nhân tử Lagrange"),
-    22: ("B", "Bài toán 7: Dùng tích phân Gauss để quy đổi tải phân bố thành tải nút"),
-    # Nhóm 3: Truyền nhiệt và năng lượng
-    12: ("C", "Bài toán 8: Tính tổng công suất nhiệt trên bề mặt tấm pin năng lượng"),
-    5:  ("C", "Bài toán 9: Cân bằng thoát nhiệt mô-đun pin xe điện (EV) hình hộp chữ nhật"),
-    15: ("C", "Bài toán 10: Ước lượng mức tiêu thụ năng lượng bằng khai triển Taylor"),
-    # Nhóm 4: Hình học kỹ thuật, cơ học chất lưu và trường vật lý
-    2:  ("D", "Bài toán 11: Tính diện tích tiết diện và lưu tải khí động biên dạng cánh NACA 0012"),
-    13: ("D", "Bài toán 12: Tính tổng điện tích trong vật thể hình trụ"),
-    14: ("D", "Bài toán 13: Tính chiều dài dây cáp có dạng parabol"),
-    17: ("D", "Bài toán 14: Kiểm tra tính nén được của dòng lưu chất bằng toán tử phân kỳ"),
-    19: ("D", "Bài toán 15: Tính lưu lượng khối lượng qua buồng phân phối khí"),
-    # Nhóm 5: Robot, dao động và mô phỏng tính toán
-    3:  ("E", "Bài toán 16: Kiểm soát vận tốc 3D và điểm kỳ dị của tay máy Robot hàn 3-DOF"),
-    4:  ("E", "Bài toán 17: Phân tích dao động và cộng hưởng khung nhà 3 tầng (Chuỗi Fourier)"),
-    23: ("E", "Bài toán 18: Dùng khử Gauss để tìm chuyển vị từ hệ phương trình FEM"),
-    24: ("E", "Bài toán 19: Dùng Newton–Raphson cho bài toán FEM phi tuyến"),
-    25: ("E", "Bài toán 20: Dùng phương pháp Newmark-beta để mô phỏng đáp ứng động theo thời gian"),
-    6:  ("E", "Bài toán 21: Thiết kế tiết diện dầm chữ nhật chịu uốn tối ưu từ phôi tròn"),
-    7:  ("E", "Bài toán 22: Tính hợp lực và tâm áp lực nền dưới bản móng tam giác"),
-    8:  ("E", "Bài toán 23: Xác định mô-men quán tính của tiết diện mặt cắt ngang khoét rỗng"),
-    9:  ("E", "Bài toán 24: Xác định trọng tâm của khối kết cấu không đồng chất (Tọa độ trụ)"),
-    10: ("E", "Bài toán 25: Tính công của trường lực tác dụng lên cơ cấu nâng chuyển"),
+    # 3.1 Các ứng dụng tiêu biểu
+    20: ("3.1", "3.1.1 Bài toán 1: Tối ưu hóa lượng thép chế tạo bể chứa thủy lực (Nhân tử Lagrange)"),
+    12: ("3.1", "3.1.2 Bài toán 2: Tính tổng công suất nhiệt trên bề mặt tấm pin năng lượng (Tích phân kép)"),
+    5:  ("3.1", "3.1.3 Bài toán 3: Phân tích cân bằng thoát nhiệt mô-đun pin xe điện hình hộp chữ nhật (Định lý Gauss-Ostrogradsky)"),
+    9:  ("3.1", "3.1.4 Bài toán 4: Xác định trọng tâm khối kết cấu không đồng chất (Tích phân bội ba trong tọa độ trụ)"),
+
+    # 3.2 Các bài toán thiết kế cơ khí và cơ học kết cấu
+    16: ("3.2", "3.2.1 Bài toán 1: Xác định trọng tâm bản mã có mật độ vật liệu không đồng đều (Tích phân kép)"),
+    21: ("3.2", "3.2.2 Bài toán 2: Thiết lập ma trận độ cứng phần tử thanh (Tích phân xác định trong FEM)"),
+    1:  ("3.2", "3.2.3 Bài toán 3: Phân tích tập trung ứng suất quanh lỗ chốt bản mã tay cần máy xúc thủy lực (Gradient và Đạo hàm theo hướng)"),
+    22: ("3.2", "3.2.4 Bài toán 4: Quy đổi tải trọng phân bố thành tải nút tương đương (Cầu phương Gauss-Legendre)"),
+
+    # 3.3 Các bài toán truyền nhiệt và năng lượng
+    18: ("3.3", "3.3.1 Bài toán 1: Xác định mật độ dòng nhiệt trên tấm kim loại (Gradient và Định luật Fourier)"),
+    11: ("3.3", "3.3.2 Bài toán 2: Xác định nhiệt độ cực đại trên bề mặt chip điện tử (Cực trị hàm nhiều biến trên miền đóng)"),
+    15: ("3.3", "3.3.3 Bài toán 3: Ước lượng mức tiêu thụ năng lượng (Khai triển Taylor nhiều biến)"),
+
+    # 3.4 Các bài toán hình học kỹ thuật, cơ học chất lưu và trường vật lý
+    2:  ("3.4", "3.4.1 Bài toán 1: Tính diện tích tiết diện và lưu tải khí động biên dạng cánh NACA 0012 (Công thức Green)"),
+    13: ("3.4", "3.4.2 Bài toán 2: Tính tổng điện tích trong vật thể hình trụ (Tích phân bội ba trong tọa độ trụ)"),
+    14: ("3.4", "3.4.3 Bài toán 3: Tính chiều dài dây cáp dạng parabol (Độ dài cung đường cong)"),
+    17: ("3.4", "3.4.4 Bài toán 4: Kiểm tra tính nén được của dòng lưu chất (Độ phân kỳ – Divergence)"),
+    19: ("3.4", "3.4.5 Bài toán 5: Tính lưu lượng khối lượng qua buồng phân phối khí (Định lý Gauss-Ostrogradsky)"),
+
+    # 3.5 Các bài toán phân tích Robot, dao động và mô phỏng tính toán
+    3:  ("3.5", "3.5.1 Bài toán 1: Kiểm soát vận tốc 3D và điểm kỳ dị của tay máy Robot hàn 3-DOF (Ma trận Jacobian)"),
+    4:  ("3.5", "3.5.2 Bài toán 2: Phân tích dao động và cộng hưởng khung nhà 3 tầng chịu sóng địa chấn (Chuỗi Fourier)"),
+    23: ("3.5", "3.5.3 Bài toán 3: Xác định chuyển vị từ hệ phương trình FEM tuyến tính (Phương pháp khử Gauss)"),
+    24: ("3.5", "3.5.4 Bài toán 4: Xác định chuyển vị cân bằng trong bài toán FEM phi tuyến (Phương pháp Newton-Raphson)"),
+    25: ("3.5", "3.5.5 Bài toán 5: Mô phỏng đáp ứng động của hệ kết cấu theo thời gian (Phương pháp Newmark-beta)"),
+
+    # 3.6 Các bài toán tối ưu hóa kết cấu, đặc trưng hình học và công của trường lực
+    6:  ("3.6", "3.6.1 Bài toán 1: Thiết kế tiết diện dầm chữ nhật chịu uốn tối ưu (Nhân tử Lagrange)"),
+    7:  ("3.6", "3.6.2 Bài toán 2: Tính hợp lực và tâm áp lực nền dưới bản móng (Tích phân kép)"),
+    8:  ("3.6", "3.6.3 Bài toán 3: Xác định mô-men quán tính tiết diện mặt cắt ngang khoét rỗng (Tích phân kép trong tọa độ cực)"),
+    10: ("3.6", "3.6.4 Bài toán 4: Tính công của trường lực tác dụng lên cơ cấu nâng chuyển (Tích phân đường loại 2)"),
 }
 
 for _pid, (_grp, _new_title) in _NEW_TITLES.items():
