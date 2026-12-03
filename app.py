@@ -306,15 +306,15 @@ def _run_preset_25_mode() -> None:
     with st.sidebar:
         st.divider()
         group_keys = list(GROUPS.keys())
-        selected_group = st.selectbox(
-            "1. Chọn thành viên phụ trách",
+      selected_group = st.selectbox(
+            "1. Chọn nhóm bài toán (3.1–3.6)",
             options=group_keys,
             format_func=lambda g: GROUPS[g]["name"],
         )
 
         prob_ids = GROUPS[selected_group]["problems"]
         selected_pid = st.selectbox(
-            "2. Chọn bài toán (1–25)",
+            "2. Chọn bài toán",
             options=prob_ids,
             format_func=lambda pid: PROBLEMS[pid]["short_title"],
         )
