@@ -722,33 +722,8 @@ def get_group_problems(group_key: str) -> List[Dict[str, Any]]:
     """Trả về danh sách cấu hình bài toán thuộc nhóm `group_key` (A–E)."""
     return [PROBLEMS[pid] for pid in GROUPS[group_key]["problems"]]
     # ==============================================================================
-# CẬP NHẬT LẠI NHÓM VÀ THỨ TỰ BÀI TOÁN 1-25 THEO MỤC LỤC TIỂU LUẬN
 # ==============================================================================
-GROUPS = {
-    "A": {
-        "name": "1. Ứng dụng tiêu biểu",
-        "problems": [16, 18, 11, 21],
-    },
-    "B": {
-        "name": "2. Ứng dụng trong thiết kế cơ khí và cơ học kết cấu",
-        "problems": [1, 20, 22],
-    },
-    "C": {
-        "name": "3. Ứng dụng trong truyền nhiệt và năng lượng",
-        "problems": [12, 5, 15],
-    },
-    "D": {
-        "name": "4. Ứng dụng trong hình học kỹ thuật, cơ học chất lưu và trường vật lý",
-        "problems": [2, 13, 14, 17, 19],
-    },
-    "E": {
-        "name": "5. Ứng dụng trong robot, dao động và mô phỏng tính toán",
-        "problems": [3, 4, 23, 24, 25, 6, 7, 8, 9, 10],
-    },
-}
-
-# ==============================================================================
-# CẬP NHẬT 6 NHÓM (3.1 - 3.6) VÀ THỨ TỰ 25 BÀI TOÁN THEO MỤC LỤC MỚI
+# CẬP NHẬT 6 NHÓM (3.1 - 3.6) VÀ THỨ TỰ 25 BÀI TOÁN KHỚP BÁO CÁO PDF
 # ==============================================================================
 GROUPS = {
     "3.1": {
@@ -764,7 +739,7 @@ GROUPS = {
         "problems": [18, 11, 15],
     },
     "3.4": {
-        "name": "3.4 Các bài toán hình học kỹ thuật, cơ học chất lưu và trường vật lý",
+        "name": "3.4 Các bài toán theo hình học kỹ thuật, cơ học chất lưu và trường vật lý",
         "problems": [2, 13, 14, 17, 19],
     },
     "3.5": {
@@ -781,24 +756,24 @@ _NEW_TITLES = {
     # 3.1 Các ứng dụng tiêu biểu
     20: ("3.1", "3.1.1 Bài toán 1: Tối ưu hóa lượng thép chế tạo bể chứa thủy lực (Nhân tử Lagrange)"),
     12: ("3.1", "3.1.2 Bài toán 2: Tính tổng công suất nhiệt trên bề mặt tấm pin năng lượng (Tích phân kép)"),
-    5:  ("3.1", "3.1.3 Bài toán 3: Phân tích cân bằng thoát nhiệt mô-đun pin xe điện hình hộp chữ nhật (Định lý Gauss-Ostrogradsky)"),
-    9:  ("3.1", "3.1.4 Bài toán 4: Xác định trọng tâm khối kết cấu không đồng chất (Tích phân bội ba trong tọa độ trụ)"),
+    5:  ("3.1", "3.1.3 Bài toán 3: Cân bằng thoát nhiệt mô-đun pin xe điện (EV) hình hộp chữ nhật (Định lý Gauss-Ostrogradsky)"),
+    9:  ("3.1", "3.1.4 Bài toán 4: Xác định trọng tâm của khối kết cấu không đồng chất (Tích phân bội ba trong tọa độ trụ)"),
 
     # 3.2 Các bài toán thiết kế cơ khí và cơ học kết cấu
-    16: ("3.2", "3.2.1 Bài toán 1: Xác định trọng tâm bản mã có mật độ vật liệu không đồng đều (Tích phân kép)"),
+    16: ("3.2", "3.2.1 Bài toán 1: Tính trọng tâm bản mã có mật độ vật liệu không đồng đều (Tích phân kép)"),
     21: ("3.2", "3.2.2 Bài toán 2: Thiết lập ma trận độ cứng phần tử thanh (Tích phân xác định trong FEM)"),
-    1:  ("3.2", "3.2.3 Bài toán 3: Phân tích tập trung ứng suất quanh lỗ chốt bản mã tay cần máy xúc thủy lực (Gradient và Đạo hàm theo hướng)"),
-    22: ("3.2", "3.2.4 Bài toán 4: Quy đổi tải trọng phân bố thành tải nút tương đương (Cầu phương Gauss-Legendre)"),
+    1:  ("3.2", "3.2.3 Bài toán 3: Tập trung ứng suất quanh lỗ chốt bản mã tay cần máy xúc thủy lực (Gradient và Đạo hàm theo hướng)"),
+    22: ("3.2", "3.2.4 Bài toán 4: Dùng tích phân Gauss để quy đổi tải phân bố thành tải nút (Cầu phương Gauss-Legendre)"),
 
     # 3.3 Các bài toán truyền nhiệt và năng lượng
     18: ("3.3", "3.3.1 Bài toán 1: Xác định mật độ dòng nhiệt trên tấm kim loại (Gradient và Định luật Fourier)"),
     11: ("3.3", "3.3.2 Bài toán 2: Xác định nhiệt độ cực đại trên bề mặt chip điện tử (Cực trị hàm nhiều biến trên miền đóng)"),
-    15: ("3.3", "3.3.3 Bài toán 3: Ước lượng mức tiêu thụ năng lượng (Khai triển Taylor nhiều biến)"),
+    15: ("3.3", "3.3.3 Bài toán 3: Ước lượng mức tiêu thụ năng lượng (Khai triển Taylor)"),
 
-    # 3.4 Các bài toán hình học kỹ thuật, cơ học chất lưu và trường vật lý
+    # 3.4 Các bài toán theo hình học kỹ thuật, cơ học chất lưu và trường vật lý
     2:  ("3.4", "3.4.1 Bài toán 1: Tính diện tích tiết diện và lưu tải khí động biên dạng cánh NACA 0012 (Công thức Green)"),
     13: ("3.4", "3.4.2 Bài toán 2: Tính tổng điện tích trong vật thể hình trụ (Tích phân bội ba trong tọa độ trụ)"),
-    14: ("3.4", "3.4.3 Bài toán 3: Tính chiều dài dây cáp dạng parabol (Độ dài cung đường cong)"),
+    14: ("3.4", "3.4.3 Bài toán 3: Tính chiều dài dây cáp có dạng parabol (Độ dài cung đường cong)"),
     17: ("3.4", "3.4.4 Bài toán 4: Kiểm tra tính nén được của dòng lưu chất (Độ phân kỳ – Divergence)"),
     19: ("3.4", "3.4.5 Bài toán 5: Tính lưu lượng khối lượng qua buồng phân phối khí (Định lý Gauss-Ostrogradsky)"),
 
@@ -812,7 +787,7 @@ _NEW_TITLES = {
     # 3.6 Các bài toán tối ưu hóa kết cấu, đặc trưng hình học và công của trường lực
     6:  ("3.6", "3.6.1 Bài toán 1: Thiết kế tiết diện dầm chữ nhật chịu uốn tối ưu (Nhân tử Lagrange)"),
     7:  ("3.6", "3.6.2 Bài toán 2: Tính hợp lực và tâm áp lực nền dưới bản móng (Tích phân kép)"),
-    8:  ("3.6", "3.6.3 Bài toán 3: Xác định mô-men quán tính tiết diện mặt cắt ngang khoét rỗng (Tích phân kép trong tọa độ cực)"),
+    8:  ("3.6", "3.6.3 Bài toán 3: Xác định mô-men quán tính của tiết diện mặt cắt ngang khoét rỗng (Tích phân kép)"),
     10: ("3.6", "3.6.4 Bài toán 4: Tính công của trường lực tác dụng lên cơ cấu nâng chuyển (Tích phân đường loại 2)"),
 }
 
