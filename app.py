@@ -306,7 +306,7 @@ def _run_preset_25_mode() -> None:
     with st.sidebar:
         st.divider()
         group_keys = list(GROUPS.keys())
-      selected_group = st.selectbox(
+        selected_group = st.selectbox(
             "1. Chọn nhóm bài toán (3.1–3.6)",
             options=group_keys,
             format_func=lambda g: GROUPS[g]["name"],
