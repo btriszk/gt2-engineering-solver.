@@ -368,7 +368,7 @@ def main() -> None:
         mode = st.radio(
             "Chế độ làm việc",
             options=["free", "preset25"],
-            format_func=lambda m: "✍️ Tự nhập đề & Giải tự do" if m == "free" else "📚 Thư viện 25 bài mẫu (A–E)",
+            format_func=lambda m: "✍️ Tự nhập đề & Giải tự do" if m == "free" else "📚 Thư viện 25 bài mẫu (3.1–3.6)",
         )
 
     if mode == "free":
