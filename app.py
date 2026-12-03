@@ -2,7 +2,7 @@
 app.py
 Giao diện web local chạy bằng Streamlit gồm 2 chế độ song song:
 1. Tự nhập đề & Giải tự do (9 công cụ Giải tích 2 & FEM tổng quát).
-2. Thư viện 25 bài toán ứng dụng Cơ Kỹ thuật & Mô phỏng FEM (Nhóm A–E).
+2. Thư viện 25 bài toán ứng dụng Cơ Kỹ thuật & Mô phỏng FEM (3.1–3.6).
 """
 
 from typing import Dict, Any
